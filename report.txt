@@ -1,0 +1,26 @@
+task1:
+
+   1)the class calculator is doing a lot of work which breake single responsibility 
+     principle in solid also it is type of long methods in bloaters .long class make problem like we have 
+     to change frequently the class for multiple reason
+
+   2)calculateBiImpl() in is methods there is a lot of if statement which violates swicthstatement in object oriented abuser .we can use polymorphism to slove it
+     it breaks open closed principle in solid because if we add another operatin we have to touch that methods and chagne it
+
+   3)calculateMono this method is doing a lot of work like checkng operation and doing calculatin that is long method.we have to extract methods to refactor it
+      
+
+
+Task2:
+
+in the calculate section like calculateMono or  calculateBiImpl
+  there are a lot of (if) statement that first it is maching which operation has 
+to perfrom on variable like square,add,minus,sin,cos etc here we ca perfom  s strategy design pattern
+ like we will build a abstract class name Monocalculation with methods calculate and take a referance of this abstract class to calculator class.. the operaration like add ,square,minus,squarert etc will be a class that extends moncalculations and override calculate methods.
+when the reference of moncalculation inside the calculator will be be initiate to particular strategy then it will call the methods of calculate and that particular calculation will occures by those class that extends that abstract moncalculation and return the value to calculator class
+
+
+similarly making a abstract class biocalculation 
+and the add,minu,multiply and divided extends it and ovverride calcu methods and return after doin 
+particular operation the calculator has a reference of this biocalculation abstract class and a methods to initiate a 
+strategy and direct call the clacu methods that will bring the result
